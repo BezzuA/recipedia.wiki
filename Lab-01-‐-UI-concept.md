@@ -1,3 +1,5 @@
+<img src="https://github.com/BezzuA/recipedia/blob/main/pics/Lab%2001%20-%20Draft%20of%20the%20navigation.png?raw=true" width="800">
+
 ## 1. Authentication Pages
 
 ### Login Page
