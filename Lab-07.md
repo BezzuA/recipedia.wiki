@@ -5,4 +5,4 @@ Views:
 - discussion_details (REST)
 - discussions (REST)
 - recipe_details (REST)
-- trendy_recipes (REST / GraphQL)
+- trendy_recipes (REST - implemented, not used / GraphQL - used)
