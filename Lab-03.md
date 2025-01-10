@@ -1,5 +1,3 @@
-[Test result of Lab 03](https://drive.google.com/file/d/1iOeL4_j2Z0uotN7MnJQFNVtHWRdJBIzf/view?usp=sharing)
-
 Entity:
  - Challenge
  - Comment
@@ -45,4 +43,5 @@ Service:
  - ReplyService
  - UserService
 
+<img src="https://github.com/BezzuA/recipedia/blob/main/pics/Lab%2003.png?raw=true" width="600"/>
 
