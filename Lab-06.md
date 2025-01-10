@@ -1,6 +1,4 @@
-[Test the api using GraphiQL](https://drive.google.com/file/d/1CBoaJQcNyJT1s0G4oJrRxyIpxj_Bn0fq/view?usp=sharing)
-
-<img src="https://github.com/BezzuA/recipedia/blob/main/pics/Lab%2006.png?raw=true" width="800" />
+<img src="https://github.com/BezzuA/recipedia/blob/main/pics/Lab%2006.png?raw=true" />
 
 Resolver:
 * AuthResolver
