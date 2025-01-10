@@ -1,7 +1,5 @@
 You can import this JSON file in Postman to see the APIs: 
-[APIs collection in Postman](https://drive.google.com/file/d/1FotuNmFLQN2ldDZB-Ko2vzz6Yrpj7VfB/view?usp=sharing)
-
-[Test the api using Postman](https://drive.google.com/file/d/1SFJQC3IWbYk2Rjqml5b7xxCFWN4rJLG4/view?usp=sharing)
+[APIs collection in Postman](https://github.com/BezzuA/recipedia/blob/main/assets/Lab05_Recipedia.postman_collection.json)
 
 Controllers:
 * AuthController
@@ -12,4 +10,7 @@ Controllers:
 * RecipeController
 * ReplyController
 * UserController
+
+<img src="https://github.com/BezzuA/recipedia/blob/main/pics/Lab%2005.png?raw=true" width="800" />
+
 
