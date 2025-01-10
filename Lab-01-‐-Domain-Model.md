@@ -1,0 +1,1 @@
+![Lab 01 - Domain Model](https://github.com/BezzuA/recipedia/blob/main/pics/Lab%2001%20-%20Domain%20Models.png?raw=true)
